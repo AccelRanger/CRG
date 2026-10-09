@@ -3,8 +3,12 @@
 using namespace std;
 
 int main(){
-    int c = 6;
-    int b = 9;
+    int n;
 
-    cout << "vysledok" << c+b << endl;
+    cout << "enter n: ";
+    cin >> n;
+
+
+
+    return 0;
 }

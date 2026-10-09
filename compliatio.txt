@@ -1,0 +1,1 @@
+clang++ -O3 -march=native mathstuff2.cpp -o mathstuff2
