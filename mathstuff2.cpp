@@ -13,7 +13,7 @@ int main(){
     while (n > 0) {
         left = n%10;
         sum += left;
-        sum /= 10;      
+        sum /= 10;       
     }
 
     cout << "sum: " << sum << endl;
