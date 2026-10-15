@@ -8,7 +8,5 @@ int main(){
     cout << "enter n: ";
     cin >> n;
 
-
-
     return 0;
 }
