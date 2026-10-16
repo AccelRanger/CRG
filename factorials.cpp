@@ -14,7 +14,7 @@ int main() {
         i += 1;
     }
 
-    cout << "factorial: " << v;
+    cout << "factorial: " << v << endl;
 
     return 0;
 }
