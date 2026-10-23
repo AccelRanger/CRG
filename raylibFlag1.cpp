@@ -1,18 +1,23 @@
 #include <raylib.h>
 
 int main() {
-    InitWindow(1100, 900, "bubu");
+    InitWindow(350, 225, "bubu");
     SetTargetFPS(60);
-
-    Vector2 body[] = { {25, 25}, {25, 225}, {150, 125} };
 
     while (!WindowShouldClose()) {
         BeginDrawing();
-        ClearBackground(BLACK);
+        ClearBackground(WHITE);
 
-        DrawRectangle(25, 25, 300, 100, WHITE);
-        DrawRectangle(25, 125, 300, 100, RED);
-        DrawTriangleStrip(body, 3, BLUE);
+        DrawRectangle(0, 0, 50, 50, BLUE);
+        DrawRectangle(0, 75, 50, 50, BLUE);
+        DrawRectangle(75, 0, 50, 50, BLUE);
+        DrawRectangle(75, 75, 50, 50, BLUE);
+
+        DrawRectangle(125, 0, 225, 25, BLUE);
+        DrawRectangle(125, 50, 225, 25, BLUE);
+        DrawRectangle(125, 100, 225, 25, BLUE);
+        DrawRectangle(0, 150, 350, 25, BLUE);
+        DrawRectangle(0, 200, 350, 25, BLUE);
         EndDrawing();
     }
 
