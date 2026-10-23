@@ -5,7 +5,7 @@ using namespace std;
 
 int main() {
     int a,b;
-    string temp;
+    string temp;b
 
     cout << "enter a: ";
     cin >> a;
