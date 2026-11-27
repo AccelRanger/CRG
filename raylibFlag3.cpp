@@ -4,6 +4,7 @@ int main() {
     InitWindow(200, 250, "bubu");
     SetTargetFPS(60);
 
+    int line = 0;
     float timer = 0;
 
     while (!WindowShouldClose())
