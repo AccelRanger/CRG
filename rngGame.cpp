@@ -48,7 +48,7 @@ int main(){
 
     int RNG = generateRNG();
     string hint;
-    cout << RNG << endl;    
+    //cout << RNG << endl;    
 
     while (true){
         cout << endl;
