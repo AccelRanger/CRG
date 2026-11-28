@@ -4,7 +4,7 @@
 using namespace std;
 
 int main() {
-    InitWindow(500, 500, "bubu");
+    InitWindow(600, 600, "bubu");
     SetTargetFPS(60);
 
     int seed = time(0);
@@ -20,13 +20,15 @@ int main() {
         BeginDrawing();
         ClearBackground(WHITE);
 
-        for (int i = 0; i < 500; i = i + 1) {
+        for (int i = 0; i < 600; i = i + 1) {
 
-            int x = GetRandomValue(10, 490);
-            int y = GetRandomValue(10, 490);
+            int x = GetRandomValue(10, 590);
+            int y = GetRandomValue(10, 590);
 
             Color c;
-            if (x < 250) {
+            if (y >= 300) {
+                c = BLUE;
+            } else if (x < 300) {
                 c = GREEN;
             } else {
                 c = RED;
