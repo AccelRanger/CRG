@@ -45,3 +45,8 @@ int main() {
     CloseWindow();
     return 0;
 }
+
+//in ai noone trusts.
+//its just a smart algorithm at the end.
+//so why should anyone trust it?
+//when its random and has no real understanding of the world.
